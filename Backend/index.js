@@ -12,7 +12,7 @@ const router = express.Router();
 const {v4:uuid}= require('uuid')
 const stripe = require('stripe')(process.env.STRIPE_SECRET_KEY);
 
-// const all_product = require(path.resolve(__dirname, '../Frontend/src/Components/Assets/all_product'));
+require(path.resolve(__dirname, '../Frontend/src/Components/Assets/all_product'));
 
 
 app.use(express.json());
